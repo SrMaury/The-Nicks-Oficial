@@ -1,6 +1,6 @@
 media:
-  input: imagens
-  output: /imagens
+  input: ""
+  output: ""
 
 content:
   - name: pagina-principal
@@ -9,4 +9,4 @@ content:
     path: index.html
     format: code
     options:
-     language: html 
+      language: html
