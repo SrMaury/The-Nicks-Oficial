@@ -1,0 +1,10 @@
+media:
+  input: imagens
+  output: /imagens
+
+content:
+  - name: pagina-principal
+    label: Página Inicial (HTML)
+    type: file
+    path: index.html
+    format: raw
