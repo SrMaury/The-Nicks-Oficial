@@ -1,12 +1,6 @@
-media:
-  input: ""
-  output: ""
-
 content:
   - name: pagina-principal
-    label: Página Inicial (HTML)
+    label: Página Inicial
     type: file
     path: index.html
     format: code
-    options:
-      language: html
